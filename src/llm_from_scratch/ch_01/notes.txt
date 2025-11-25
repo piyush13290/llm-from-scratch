@@ -1,0 +1,1 @@
+Ch-1 was mainly about setting up python env n all.
